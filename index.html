@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RJCouriers - Microservices Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="services/customers.js"></script>
+  <script src="services/shipments.js"></script>
+  <script src="services/tracking.js"></script>
+  <script src="services/reports.js"></script>
+</head>
+<body>
+  <header>
+    <h1>RJCouriers (Microservices Demo)</h1>
+    <nav>
+      <ul>
+        <li><a href="#" onclick="loadService('dashboard')">Dashboard</a></li>
+        <li><a href="#" onclick="loadService('customers')">Customers</a></li>
+        <li><a href="#" onclick="loadService('shipments')">Shipments</a></li>
+        <li><a href="#" onclick="loadService('tracking')">Tracking</a></li>
+        <li><a href="#" onclick="loadService('reports')">Reports</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <h2>Welcome</h2>
+    <p>Select a service from the menu.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 RJCouriers. Microservices Demo</p>
+  </footer>
+</body>
+</html>
